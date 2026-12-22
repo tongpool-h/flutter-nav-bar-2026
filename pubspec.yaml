@@ -1,0 +1,19 @@
+name: navbar_demo
+description: Four modern bottom navigation bar styles (Voyara colours).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0 # Flutter 3.27 or newer (uses Color.withValues)
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
